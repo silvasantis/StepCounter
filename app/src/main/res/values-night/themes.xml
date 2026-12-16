@@ -1,0 +1,4 @@
+<resources>
+    <!-- Dark variant of the application theme (see values/themes.xml). -->
+    <style name="Theme.StepCounter" parent="android:Theme.Material.NoActionBar" />
+</resources>
